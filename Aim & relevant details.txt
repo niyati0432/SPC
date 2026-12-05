@@ -1,0 +1,59 @@
+PRACTICAL LAB FILE SUMMARY: STRUCTURED PROGRAMMING CONCEPTS (26CSE0105)
+
+
+1. DOCUMENT & SUBMISSION DETAILS
+
+- Course Name   : Structured Programming Concepts (26CSE0105)
+- Program       : Bachelor of Engineering (CSE), 1st Semester, Batch-2026
+- Department    : Department of Computer Science and Engineering
+- Institution   : Chitkara University School of Engineering and Technology, Punjab
+- Submitted By  : Niyati Bansal (Roll No.: 2610990432, Group No.: 9)
+- Submitted To  : Dr. Abhishek Khanna (Professor, CSE)
+
+
+2. OVERALL AIM OF THE FILE
+
+To document 30 progressive C programming practical experiments covering compiler setup, basic program structure, preprocessor directives, variables, data types, operators, conditional branching, iterative loops, pattern printing, user-defined functions, storage classes, 1D/2D arrays, structures, and built-in string manipulation functions.
+
+
+3. INDEX OF EXPERIMENTS & AIMS
+
+Exp 01: Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first "Hello, World!" program. Understand program structure, preprocessors, and compilation flow.
+Exp 02: Write a simple C program to print "Hello, C!" on the screen. Include comments, experiment with main() function and basic syntax. Compile and run the program.
+Exp 03: Write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in your code.
+Exp 04: Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way.
+Exp 05: Declare variables of different types (int, float, char) and constants. Assign values and print them. Experiment with naming conventions and scope.
+Exp 06: Write a program to demonstrate different data types and type modifiers. Print sizes using sizeof() and perform sample arithmetic operations.
+Exp 07: Implement a program to perform arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations. Display results clearly.
+Exp 08: Write a program using ternary operator to find the maximum of three numbers. Perform type casting between int, float, and char types.
+Exp 09: Write a program to evaluate algebraic and kinematic equations: V = u + at, S = ut + 1/2at^2, T = 2*a + (b**1/2) + 9c, and H = (b^2)**1/2 + p^2.
+Exp 10: Create a program that calculates grades based on marks using if-else and else-if ladder. Implement a switch-case for displaying grade remarks.
+Exp 11: Create a program using while loop to print the sum of first n natural numbers.
+Exp 12: Create a program to check whether a number is Armstrong or not using for loop.
+Exp 13: Create a program to count the digits in a number and print the reverse of the number.
+Exp 14: Implement a program to generate the Fibonacci series.
+Exp 15: Write programs using switch-case statement to (i) check whether an input alphabet is a vowel or consonant, and (ii) check whether a number is positive, negative, or zero.
+Exp 16: Write a program to print left-aligned and right-aligned right-angled star (*) triangle patterns using nested loops.
+Exp 17: Write a program to print a 6x6 sequential number grid pattern (1 to 36) using nested for loops.
+Exp 18: Write programs for printing the first 10 Fibonacci numbers, finding the sum of even numbers till N, and demonstrating break/continue/goto in a loop.
+Exp 19: Write a program to display prime numbers between given intervals using functions/loops.
+Exp 20: Write user-defined functions/programs for (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers.
+Exp 21: Experiment with auto, static, register, and extern storage class variables.
+Exp 22: Create a program to store student marks in a 1D array to calculate total, average, highest, and lowest marks, and implement a 2D array for matrix addition.
+Exp 23: Find all duplicate elements in a given array of integers.
+Exp 24: Create a program to multiply two matrices using multi-dimensional arrays.
+Exp 25: Use array concepts to find the transpose of a matrix.
+Exp 26: Implement a structure for student details, store multiple students in an array, and display their information.
+Exp 27: Create a program to add two distances in inches and feet using structures.
+Exp 28: Create a program to add two complex numbers using structures in C.
+Exp 29: Store information of five employees using both array of structures and array within structure concepts.
+Exp 30: Write a menu-driven program to demonstrate in-built string functions: strlen(), strcat(), strcpy(), strcmp(), and strrev().
+
+
+4. STRUCTURE OF EACH EXPERIMENT
+
+Each practical entry in the document follows a standard lab format:
+1. Aim
+2. Concept Used & Logic / Working
+3. Program (Complete C Source Code)
+4. Output Screenshot (VS Code / PowerShell Terminal execution)
